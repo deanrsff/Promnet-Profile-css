@@ -1,0 +1,46 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#header{
+    background-color: pink;
+    padding: 10px;
+    text-align: center;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.profil{
+    text-align: center;
+}
+
+.gambar{
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+}
+
+.galeri{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.kartu-aktivitas{
+    background-color:pink;
+    padding: 20px;
+    border: 3px solid rgb(249, 105, 129);
+    border-radius: 15%;
+    width: 10px;
+    flex-basis: 20%;
+    text-align: center;
+}
+
+.kartu-aktivitas:hover{
+    background-color: palevioletred;
+    color: rgb(255, 255, 255);
+}
